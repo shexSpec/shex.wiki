@@ -1,3 +1,3 @@
-# That's SOME file
+# That's SOME file in a subdir
 
 text
