@@ -145,40 +145,40 @@ The following serialization formats exists
 * ''Towards an RDF validation language based on Regular Expression derivatives'', Jose Emilio Labra Gayo, Eric Prud'Hommeaux, Slawek Staworko and Harold Solbrig. [PDF](http://labra.github.io/ShExcala/papers/LWDM2015.pdf), [Slides](http://www.slideshare.net/jelabra/towards-an-rdf-validation-language-based-on-regular-expression-derivatives)
 * ''Shape Expressions: An RDF validation and transformation language'', Eric Prud'hommeaux, Jose Emilio Labra Gayo, Harold Solbrig, [10th International Conference on Semantic Systems](http://www.semantics.cc/), Sept. 2015, Leipzig, Germany, [PDF](http://labra.github.io/ShExcala/papers/semantics2014.pdf), [Slides](http://www.slideshare.net/jelabra/semantics-2014)
 * ''Validating and Describing Linked Data Portals using RDF Shape Expressions'', Jose Emilio Labra Gayo, Eric Prud'hommeaux, Harold Solbrig, [1st Workshop on Linked Data Quality](http://ldq.semanticmultimedia.org/), Sept. 2015, Leipzig, Germany, [PDF](http://labra.github.io/ShExcala/papers/ldq2014.pdf), [Slides](http://www.slideshare.net/jelabra/linked-dataquality-2014)
-* ''An RDF validation and transformation language'', Eric Prud'hommeax, Jose Emilio Labra Gayo and Harold Solbrig, [http://dl.acm.org/citation.cfm?id=2660523  SEM '14 Proceedings of the 10th International Conference on Semantic Systems], Leipzig, Germany, September 04 - 05, 2014 ([http://2014.semantics.cc/www.semantics.cc/programme/accepted-papers/index.html Best Paper Award])
+* ''An RDF validation and transformation language'', Eric Prud'hommeax, Jose Emilio Labra Gayo and Harold Solbrig, [http://dl.acm.org/citation.cfm?id=2660523  SEM '14 Proceedings of the 10th International Conference on Semantic Systems], Leipzig, Germany, September 04 - 05, 2014 ([Best Paper Award](http://2014.semantics.cc/www.semantics.cc/programme/accepted-papers/index.html)
 
-==Discussion & Proposed Features ==
+## Discussion and Proposed Features
 
-See [[ShEx/CurrentDiscussion|here]] for the currently ongoing discussions
+See __ShEx/CurrentDiscussion|here__ for the currently ongoing discussions
 
-[https://github.com/shexSpec/shex/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0 Issuelist 2.0]
+[Issuelist 2.0](https://github.com/shexSpec/shex/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0)
 
-[https://github.com/shexSpec/shex/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1 Issuelist 2.1]
+[Issuelist 2.1](https://github.com/shexSpec/shex/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1)
 
 ### Submitting & resolving issues (under discussion)
 
-All ShEx issues are tracked in [https://github.com/shexSpec/shex/issues Github]. 
+All ShEx issues are tracked in [Github](https://github.com/shexSpec/shex/issues).
 There is no requirement for submitting a new issue. Anyone, even people outside the ShEx CG can open an issue.
 However, we have a pre-defined workflow for closing issues.
 
 After an issue is opened, it can be discussed directly in github, in form of other comments, or during the group telcos.
 People can suggest a proposal to close an issue by adding a comment starting with the keyword "PROPOSAL:" and explaining the proposed solution.
-The issue is tagged with the label "[https://github.com/shexSpec/shex/labels/Voting-Needed Voting-Needed]" and an email is sent to the mailing list asking for all members to vote.
-All members can cast their votes directly on the proposal comment using the [https://github.com/blog/2119-add-reactions-to-pull-requests-issues-and-comments|github reaction icons].
+The issue is tagged with the label "[Voting-Needed](https://github.com/shexSpec/shex/labels/Voting-Needed)" and an email is sent to the mailing list asking for all members to vote.
+All members can cast their votes directly on the proposal comment using the [github reaction icons](https://github.com/blog/2119-add-reactions-to-pull-requests-issues-and-comments).
 The suggested reactions are "+1", "-1" and "confused". The issue can be resolved if there are only +1 reactions 1 week after the proposal announcement or there is no competing proposal.
 In other cases, the issues are resolved during the groups telcos.
 Every issue is resolved with a new comment stating the accepted proposal, the member votes and a comment on if it was resolved automatically or during a telco.
 
 ## Specification/Tutorials
 
-* [http://shexspec.github.io/primer/ Primer]
-* [https://shexspec.github.io/spec/ ShEx2 specification]
-* [https://github.com/shexSpec/shex.js The main implementation]
-* [https://github.com/shexSpec/shexTest/ Test suite]
-* [http://shexspec.github.io/shexTest/reports/#ShEx-validation-tests Implementation report]
-* [https://github.com/shexSpec/shex/tree/master/meetings Group Meetings]
-* [https://www.w3.org/community/shex/ The W3C community group]
-* [https://lists.w3.org/Archives/Public/public-shex/ Group mailing list]
-* [https://gitter.im/shapeExpressions/Lobby Gitter for the group]
-* [[ShEx/API|API (discussion)]]
+* [Primer](http://shexspec.github.io/primer/)
+* [ShEx2 specification](https://shexspec.github.io/spec/)
+* [The main implementation[(https://github.com/shexSpec/shex.js)
+* [Test suite](https://github.com/shexSpec/shexTest/)
+* [Implementation report](http://shexspec.github.io/shexTest/reports/#ShEx-validation-tests)
+* [Group Meetings](https://github.com/shexSpec/shex/tree/master/meetings)
+* [The W3C community group](https://www.w3.org/community/shex/)
+* [Group mailing list](https://lists.w3.org/Archives/Public/public-shex/)
+* [Gitter for the group](https://gitter.im/shapeExpressions/Lobby)
+* __ShEx/API|API (discussion)__
 
