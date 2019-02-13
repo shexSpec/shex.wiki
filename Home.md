@@ -1,3 +1,5 @@
+Migrated from [W3 wiki](https://www.w3.org/2001/sw/wiki/ShEx)
+
 The Shape Expressions (ShEx) language describes RDF graph structures. These descriptions identify predicates and their associated cardinalities and datatypes. ShEx shapes can be used to communicate data structures associated with some process or interface, generate or validate data, or drive user interfaces. 
 It is intended to:
 
