@@ -188,5 +188,5 @@ Every issue is resolved with a new comment stating the accepted proposal, the me
 * [The W3C community group](https://www.w3.org/community/shex/)
 * [Group mailing list](https://lists.w3.org/Archives/Public/public-shex/)
 * [Gitter for the group](https://gitter.im/shapeExpressions/Lobby)
-* [[API (discussion)|ShEx/API]]
+* [[API (discussion)|API]]
 
