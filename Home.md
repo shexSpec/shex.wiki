@@ -1,4 +1,4 @@
-The '''Shape Expressions''' ('''ShEx''') language describes RDF graph structures. These descriptions identify predicates and their associated cardinalities and datatypes. ShEx shapes can be used to communicate data structures associated with some process or interface, generate or validate data, or drive user interfaces. 
+The Shape Expressions (ShEx) language describes RDF graph structures. These descriptions identify predicates and their associated cardinalities and datatypes. ShEx shapes can be used to communicate data structures associated with some process or interface, generate or validate data, or drive user interfaces. 
 It is intended to:
 
 * validate RDF documents.
@@ -54,7 +54,7 @@ Shex definition can be defined in three syntaxes: ShExC (ShEx Compact format), S
 
 Live Demo Examples:
 
-* [http://rawgit.com/shexSpec/shex.js/ld/doc/shex-simple.html simple validator interface]
+* [simple validator interface](http://rawgit.com/shexSpec/shex.js/ld/doc/shex-simple.html)
 
 ### [SHACLex](http://labra.github.io/shaclex/)
 * Syntax: ShExC, ShExJ, ShExR (ongoing work), SHACL
@@ -68,7 +68,7 @@ Live demo:
 
 ### [ShEx Ruby](https://github.com/ruby-rdf/shex)
 * Syntax: ShExC, ShExJ, ShExR
-* Developer: [http://greggkellogg.net/ Gregg Kellogg]
+* Developer: [Gregg Kellogg](http://greggkellogg.net/)
 * Programming language: Ruby
 
 
@@ -81,52 +81,52 @@ Live demo:
 
 ### [RDFShape](http://rdfshape.weso.es)
 * Syntax: ShExc (Shex compact syntax) with some extensions like regex
-* Developer: [http://www.di.uniovi.es/~labra Jose Emilio Labra Gayo]
+* Developer: [Jose Emilio Labra Gayo](http://www.di.uniovi.es/~labra)
 * Algorithm: Regular expression derivatives 
 * Programming language: Scala
 * Extra features: Online RDF validator based on [http://labra.github.io/ShExcala/ Shexcala]
 
 ### [Shexcala](http://labra.github.io/ShExcala/)
 * Syntax: ShEx compact syntax
-* Developer: [http://www.di.uniovi.es/~labra Jose Emilio Labra Gayo]
+* Developer: [Jose Emilio Labra Gayo](http://www.di.uniovi.es/~labra)
 * Algorithm: Regular expression derivatives and backtracking (by selection)
 * Programming language: Scala
 * Extra features: Negation, Reverse arcs, language tags, regexps
-* Note: this library is no longer maintained. The new version is [http://labra.github.io/shaclex/ SHACLex]
+* Note: this library is no longer maintained. The new version is [SHACLex](http://labra.github.io/shaclex/)
 
 ### [JSShexTest ShEx1](http://www.jessevandam.nl)
 * Formats: ShExR and ShExC(partly)
 * Language: Javascript based
 * Algorithm: State based
 * Developer: Jesse van Dam
-* Working version: [http://www.jessevandam.nl].
-* Source code [https://github.com/jessevdam/shextest] (uses a local web server that can be started with ruby and accessed via localhost:4567).
+* Working version: http://www.jessevandam.nl.
+* Source code: https://github.com/jessevdam/shextest (uses a local web server that can be started with ruby and accessed via localhost:4567).
 
-For the validation code see [https://github.com/jessevdam/shextest/blob/master/js/validate.js] for the validation process (easy to read). Further description can be found here at [[ValidationCode]].
+For the validation code see https://github.com/jessevdam/shextest/blob/master/js/validate.js for the validation process (easy to read). Further description can be found here at __ValidationCode__.
 
 ### [Haws](http://labra.github.io/Haws/)
 * Syntax: Abstract syntax (no parser)
 * Semantics: Closed shapes based on operational semantics
-* Developer: [http://www.di.uniovi.es/~labra Jose Emilio Labra Gayo]
+* Developer: [Jose Emilio Labra Gayo](http://www.di.uniovi.es/~labra)
 * Algorithm: Backtracking. This implementation was just a research prototype
 * Programming language: Haskell
 
 ## Test cases
 
-* [https://github.com/shexSpec/shexTest/ ShEx test suite] / [http://shexspec.github.io/test-suite/index.html test suite description]
-* [http://shexspec.github.io/shexTest/reports/#ShEx-validation-tests implementation report]
+* [ShEx test suite](https://github.com/shexSpec/shexTest/) / [test suite description](http://shexspec.github.io/test-suite/index.html)
+* [implementation report](http://shexspec.github.io/shexTest/reports/#ShEx-validation-tests)
 
 ## ShapeMap
 
 The complete validation process is separated in 2 steps. 
 
-'''Step 1''' 
+__Step 1__.
 The creation of the Node to (multiple) Shapes mapping named as the "ShapeMap" [https://shexspec.github.io/spec/#h-shape-map Shape Map] using different techniques, which are at the moment not part of the SHEX standard. The only mapping included in the standard is the default "ShapeMap". This "ShapeMap" contain only a mapping between the start Node (given as parameter to validation process) and start Shape given in the ShEx schema. 
 
-The [[ShEx/ShapeMap]] page describes different techniques for associating nodes with shapes.
+The __ShEx/ShapeMap__ page describes different techniques for associating nodes with shapes.
 
-'''Step 2'''
-The ShEx validation as described in the spec[https://shexspec.github.io/spec/]. Every node in the "ShapeMap" is validated against each of the associated shapes.
+__Step 2__.
+The ShEx validation as described in the [spec](https://shexspec.github.io/spec/). Every node in the "ShapeMap" is validated against each of the associated shapes.
 Any nodes that neither are in the ShapeMap nor visited during the validation process are not validated.
 
 This separation ensures that shapes are semantically independent and can be linked to different things dependent on the node to shape mapping.
@@ -135,16 +135,16 @@ This separation ensures that shapes are semantically independent and can be link
 
 The following serialization formats exists
 * ShExc - Shex compact format as given in the example above 
-* ShExR - The RDF version for ShEx, schema's herefore can be found at [https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.shex ShExR schema as ShExc], [https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.ttl ShExR as ShExR], [https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.json ShExR as ShExJ ]
-* ShExJ - The JSON-LD(= JSON) version for ShEx, which can be created from ShExR(data model is the same) after applying the context in [https://github.com/shexSpec/shexspec.github.io/blob/json-ld-ns-source/ns/context.jsonld @context] and framing, [https://github.com/shexSpec/shexTest/blob/master/doc/ShExJ.jsg ShExJ in JSON grammer]
-* ShExV - The validation report format in JSON, [https://github.com/shexSpec/shexTest/blob/master/doc/ShExV.jsg validation rapport in JSON grammer]
+* ShExR - The RDF version for ShEx, schema's herefore can be found at [ShExR schema as ShExC](https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.shex), [ShExR as ShExR](https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.ttl, [ShExR as ShExJ](https://github.com/shexSpec/shexTest/blob/master/doc/ShExR.json)
+* ShExJ - The JSON-LD(= JSON) version for ShEx, which can be created from ShExR (data model is the same) after applying the context in [@context](https://github.com/shexSpec/shexspec.github.io/blob/json-ld-ns-source/ns/context.jsonld) and framing, [ShExJ in JSON grammar](https://github.com/shexSpec/shexTest/blob/master/doc/ShExJ.jsg ShExJ)
+* ShExV - The validation report format in JSON, [validation report in JSON grammar](https://github.com/shexSpec/shexTest/blob/master/doc/ShExV.jsg)
 
 # Publications about ShEx
 
-* ''Complexity and Expressiveness of ShEx for RDF'', In International Conference on Database Theory (ICDT) 2015. With S. Staworko, J. E. Labra Gayo, S. Hym, E. G. Prud’hommeaux, and H. Solbrig. [http://www.grappa.univ-lille3.fr/~staworko/papers/staworko-icdt15a.pdf PDF]
-* ''Towards an RDF validation language based on Regular Expression derivatives'', Jose Emilio Labra Gayo, Eric Prud'Hommeaux, Slawek Staworko and Harold Solbrig. [http://labra.github.io/ShExcala/papers/LWDM2015.pdf PDF][http://www.slideshare.net/jelabra/towards-an-rdf-validation-language-based-on-regular-expression-derivatives Slides]
-* ''Shape Expressions: An RDF validation and transformation language'', Eric Prud'hommeaux, Jose Emilio Labra Gayo, Harold Solbrig, [http://www.semantics.cc/ 10th International Conference on Semantic Systems], Sept. 2015, Leipzig, Germany, [http://labra.github.io/ShExcala/papers/semantics2014.pdf PDF][http://www.slideshare.net/jelabra/semantics-2014 Slides]
-* ''Validating and Describing Linked Data Portals using RDF Shape Expressions'', Jose Emilio Labra Gayo, Eric Prud'hommeaux, Harold Solbrig, [http://ldq.semanticmultimedia.org/ 1st Workshop on Linked Data Quality], Sept. 2015, Leipzig, Germany, [http://labra.github.io/ShExcala/papers/ldq2014.pdf PDF][http://www.slideshare.net/jelabra/linked-dataquality-2014 Slides]
+* ''Complexity and Expressiveness of ShEx for RDF'', In International Conference on Database Theory (ICDT) 2015. With S. Staworko, J. E. Labra Gayo, S. Hym, E. G. Prud’hommeaux, and H. Solbrig. [PDF](http://www.grappa.univ-lille3.fr/~staworko/papers/staworko-icdt15a.pdf)
+* ''Towards an RDF validation language based on Regular Expression derivatives'', Jose Emilio Labra Gayo, Eric Prud'Hommeaux, Slawek Staworko and Harold Solbrig. [PDF](http://labra.github.io/ShExcala/papers/LWDM2015.pdf), [Slides](http://www.slideshare.net/jelabra/towards-an-rdf-validation-language-based-on-regular-expression-derivatives)
+* ''Shape Expressions: An RDF validation and transformation language'', Eric Prud'hommeaux, Jose Emilio Labra Gayo, Harold Solbrig, [10th International Conference on Semantic Systems](http://www.semantics.cc/), Sept. 2015, Leipzig, Germany, [PDF](http://labra.github.io/ShExcala/papers/semantics2014.pdf), [Slides](http://www.slideshare.net/jelabra/semantics-2014)
+* ''Validating and Describing Linked Data Portals using RDF Shape Expressions'', Jose Emilio Labra Gayo, Eric Prud'hommeaux, Harold Solbrig, [1st Workshop on Linked Data Quality](http://ldq.semanticmultimedia.org/), Sept. 2015, Leipzig, Germany, [PDF](http://labra.github.io/ShExcala/papers/ldq2014.pdf), [Slides](http://www.slideshare.net/jelabra/linked-dataquality-2014)
 * ''An RDF validation and transformation language'', Eric Prud'hommeax, Jose Emilio Labra Gayo and Harold Solbrig, [http://dl.acm.org/citation.cfm?id=2660523  SEM '14 Proceedings of the 10th International Conference on Semantic Systems], Leipzig, Germany, September 04 - 05, 2014 ([http://2014.semantics.cc/www.semantics.cc/programme/accepted-papers/index.html Best Paper Award])
 
 ==Discussion & Proposed Features ==
