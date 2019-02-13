@@ -1,5 +1,11 @@
 Migrated from [W3 wiki](https://www.w3.org/2001/sw/wiki/ShEx)
 
+= SHEXWIKI [[ShEx/API|API (discussion)]]
+= SHEXWIKI [[ShEx/CurrentDiscussion]]
+= SHEXWIKI [[ShEx/ShapeMap]]
+= SHEXWIKI [[ShEx_Examples|page]] contains some simple examples using ShEx.
+= SHEXWIKI [[ValidationCode]]
+
 The Shape Expressions (ShEx) language describes RDF graph structures. These descriptions identify predicates and their associated cardinalities and datatypes. ShEx shapes can be used to communicate data structures associated with some process or interface, generate or validate data, or drive user interfaces. 
 It is intended to:
 
@@ -96,7 +102,7 @@ Live demo:
 * Extra features: Negation, Reverse arcs, language tags, regexps
 * Note: this library is no longer maintained. The new version is [SHACLex](http://labra.github.io/shaclex/)
 
-### [JSShexTest ShEx1](http://www.jessevandam.nl)
+### [JSShexTest (ShEx1)](http://www.jessevandam.nl)
 * Formats: ShExR and ShExC(partly)
 * Language: Javascript based
 * Algorithm: State based
@@ -182,5 +188,5 @@ Every issue is resolved with a new comment stating the accepted proposal, the me
 * [The W3C community group](https://www.w3.org/community/shex/)
 * [Group mailing list](https://lists.w3.org/Archives/Public/public-shex/)
 * [Gitter for the group](https://gitter.im/shapeExpressions/Lobby)
-* __ShEx/API|API (discussion)__
+* [[API (discussion)}ShEx/API]]
 
