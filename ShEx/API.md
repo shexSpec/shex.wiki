@@ -1,3 +1,5 @@
+Migrated from https://www.w3.org/2001/sw/wiki/ShEx/API
+
 ShEx API
 
 = Design questions =
