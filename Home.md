@@ -5,14 +5,15 @@ It is intended to:
 * communicate expected graph patterns for interfaces.
 * generate user interface forms and interface code.
 
-A [http://rawgit.com/shexSpec/shex.js/master/doc/shex-simple.html# simple ShEx demo] shows up data validates against a schema.
+A [simple ShEx demo](http://rawgit.com/shexSpec/shex.js/master/doc/shex-simple.html#) shows up data validates against a schema.
 
-The [http://shex.io/ ShEx Homepage] includes links to specifications and examples. This wiki gathers extensions and conventions maintained by the ShEx community and provides a scratch space for discussions around advancing the specification.
+The [ShEx Homepage](http://shex.io/) includes links to specifications and examples. This wiki gathers extensions and conventions maintained by the ShEx community and provides a scratch space for discussions around advancing the specification.
 
-If you would like to participate in the standardization of ShEx, please join the [https://www.w3.org/community/shex ShEx Community Group].
+If you would like to participate in the standardization of ShEx, please join the [ShEx Community Group](https://www.w3.org/community/shex).
 
-== Example ==
+## Example
 
+```
  <IssueShape> {                            # A Issue shape
      :state [ :unassigned :assigned ];     #   has a state with 2 possible values
      :reportedBy @<UserShape>;             #   is reported by a user
@@ -30,20 +31,21 @@ If you would like to participate in the standardization of ShEx, please join the
      ); 
      foaf:mbox shex:IRI ?                  # mbox Optional, any IRI
  }
+```
 
-A separate [[ShEx_Examples|page]] contains some simple examples using ShEx.
+A separate __[[ShEx_Examples|page]]__ contains some simple examples using ShEx.
 
 The following list contains a list of examples that employ ShEx:
 
-* [http://weso.github.io/landportalDoc/data/ LandPortal documentation using ShEx]
-* [http://weso.github.io/wiDoc/#indicator Web Index Data Portal documentation using ShEx]
-* [http://www.w3.org/2013/12/FDA-TA/subject.shex FDA Renal Transplantation Ontology]
+* [LandPortal documentation using ShEx](http://weso.github.io/landportalDoc/data/)
+* [Web Index Data Portal documentation using ShEx](http://weso.github.io/wiDoc/#indicator)
+* [RDA Renal Transplantation Ontology](http://www.w3.org/2013/12/FDA-TA/subject.shex)
 
 Shex definition can be defined in three syntaxes: ShExC (ShEx Compact format), ShExJ (a JSON-LD syntax) and ShExR (the RDF corresponding to ShExJ).
 
-== Implementations ==
+## Implementations
 
-=== [https://github.com/shexSpec/shex.js ShEx.js] ===
+### [ShEx.js](https://github.com/shexSpec/shex.js)
 
 * Formats: ShExC, ShExJ, ShExR 
 * Language: javascript based
@@ -54,7 +56,7 @@ Live Demo Examples:
 
 * [http://rawgit.com/shexSpec/shex.js/ld/doc/shex-simple.html simple validator interface]
 
-=== [http://labra.github.io/shaclex/ SHACLex] ===
+### [SHACLex](http://labra.github.io/shaclex/)
 * Syntax: ShExC, ShExJ, ShExR (ongoing work), SHACL
 * Developer: [http://www.di.uniovi.es/~labra Jose Emilio Labra Gayo]
 * Algorithm: Implementation based on monads and regular expression detivatives with support for both ShEx and SHACL
@@ -62,15 +64,15 @@ Live Demo Examples:
 
 Live demo:
 
-* [http://shaclex.herokuapp.com SHACLEX server]
+* [SHACLEX server](http://shaclex.herokuapp.com)
 
-=== [https://github.com/ruby-rdf/shex ShEx Ruby] ===
+### [ShEx Ruby](https://github.com/ruby-rdf/shex)
 * Syntax: ShExC, ShExJ, ShExR
 * Developer: [http://greggkellogg.net/ Gregg Kellogg]
 * Programming language: Ruby
 
 
-=== [https://gforge.inria.fr/projects/shex-impl/ ShEx implementation in Java (Lille)] ===
+### [ShEx implementation in Java (Lille)](https://gforge.inria.fr/projects/shex-impl/)
 * Syntax: ShExJ
 * Developer: Iovka Boneva
 * Programming language: Java
