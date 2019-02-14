@@ -175,7 +175,7 @@ Every issue is resolved with a new comment stating the accepted proposal, the me
 
 * [Primer](http://shexspec.github.io/primer/)
 * [ShEx2 specification](https://shexspec.github.io/spec/)
-* [The main implementation[(https://github.com/shexSpec/shex.js)
+* [The main implementation](https://github.com/shexSpec/shex.js)
 * [Test suite](https://github.com/shexSpec/shexTest/)
 * [Implementation report](http://shexspec.github.io/shexTest/reports/#ShEx-validation-tests)
 * [Group Meetings](https://github.com/shexSpec/shex/tree/master/meetings)
