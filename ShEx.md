@@ -1,8 +1,4 @@
-Migrated from [W3 wiki](https://www.w3.org/2001/sw/wiki/ShEx)
-
-= SHEXWIKI [[ShEx/CurrentDiscussion]]
-= SHEXWIKI [[ShEx/ShapeMap]]
-= SHEXWIKI [[ValidationCode]]
+Migrated from https://www.w3.org/2001/sw/wiki/ShEx
 
 The Shape Expressions (ShEx) language describes RDF graph structures. These descriptions identify predicates and their associated cardinalities and datatypes. ShEx shapes can be used to communicate data structures associated with some process or interface, generate or validate data, or drive user interfaces. 
 It is intended to:
@@ -155,7 +151,7 @@ The following serialization formats exists
 
 ## Discussion and Proposed Features
 
-See __ShEx/CurrentDiscussion|here__ for the currently ongoing discussions
+See [[CurrentDiscussion|current discussion page]] for ongoing discussions.
 
 [Issuelist 2.0](https://github.com/shexSpec/shex/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0)
 
