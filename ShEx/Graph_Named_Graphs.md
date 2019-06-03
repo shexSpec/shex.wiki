@@ -1,4 +1,5 @@
 Migrated from https://www.w3.org/2001/sw/wiki/ShEx/Graph_Named_Graphs
+Older text: https://www.w3.org/2001/sw/wiki/ShEx/Obsolete/CurrentDiscussion#Support_for_graphs
 
 # GRAPH constraints
 
