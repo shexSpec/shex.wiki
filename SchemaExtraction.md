@@ -1,4 +1,4 @@
-# ShEx Schema Inference
+# ShEx Schema Extraction
 
 several efforts:
 * [RDF2Graph](https://galaxyproject.org/use/rdf2graph/)(Jesse Van Dam)

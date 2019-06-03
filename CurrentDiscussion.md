@@ -158,4 +158,4 @@ Schema:
   <nowiki><GShape></nowiki> { :p2 . }
 
 === Discussion 5, Unique ===
-* [[ShEx/Unique UNIQUE]]
+* [[Unique]]
