@@ -42,10 +42,11 @@ T | TC
 3 | TC2, TC4, TC5
 4 | TC3
 
-Possible assignments of T to TC can be restricted to those which satisfy the regular bag expression `(12|34+)5`.
+Possible assignments of T to TC can be restricted to those which satisfy the single-occurrence regular bag expression (SORBE) `(12|34+)5`.
 A regular bag expression can be satisfied by taking scanning the input for any matching symbol (vs. "regular" regular expression where the state machine accepts only the next token).
+For an efficient way to evaluate SORBEs, see Theorum 8.3 in http://researchers.lille.inria.fr/~staworko/papers/staworko-arxiv-shex.pdf .
 
-Now we "count" our way through the assignments and try to satisfy the RBE:
+Now we "count" our way through the assignments and try to satisfy the SORBE:
 
 T | TC
 -- | --
@@ -54,7 +55,7 @@ T | TC
 3 | TC2
 4 | TC3
 
-produces the ordered) series: `2223`, which doesn't match the RBE.
+produces the ordered) series: `2223`, which doesn't match the SORBE.
 
 T | TC
 -- | --
@@ -63,7 +64,7 @@ T | TC
 3 | TC2
 4 | TC3
 
-produces the ordered) series: `4223`, which doesn't match the RBE.
+produces the ordered) series: `4223`, which doesn't match the SORBE.
 
 ...
 
@@ -74,7 +75,7 @@ T | TC
 3 | TC5
 4 | TC3
 
-produces the ordered) series: `3445`, which matches the RBE. A candidate solution is
+produces the ordered) series: `3445`, which matches the SORBE. A candidate solution is
 
 ``` turtle
 <S1> {
@@ -97,7 +98,7 @@ T | TC
 3 | TC4
 4 | TC3
 
-which produces also produces the (ordered) series: `3445`, which matches the RBE. The solution:
+which produces also produces the (ordered) series: `3445`, which matches the SORBE. The solution:
 
 ``` turtle
 <S1> {
