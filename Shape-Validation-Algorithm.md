@@ -91,7 +91,7 @@ produces the ordered) series: `3445`, which matches the SORBE. A candidate solut
 }
 ````
 
-But wait, the values don't match. Reject that and keep going until we get to.
+But wait, the values don't match. Reject that and keep going until we get to:
 
 T | TC
 -- | --
