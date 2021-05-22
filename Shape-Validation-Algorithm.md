@@ -46,7 +46,7 @@ and pick exactly one assignment of T -> TC from the above list.
 
 Possible assignments of T to TC can be restricted to those which satisfy the single-occurrence regular bag expression (SORBE) `(12|34+)5`.
 A regular bag expression can be satisfied by taking scanning the input for any matching symbol (vs. "regular" regular expression where the state machine accepts only the next token).
-Theorum 8.3 in http://researchers.lille.inria.fr/~staworko/papers/staworko-arxiv-shex.pdf shows a PTIME algorithm to evaluate SORBEs.
+Theorem 8.3 in http://researchers.lille.inria.fr/~staworko/papers/staworko-arxiv-shex.pdf shows a PTIME algorithm to evaluate SORBEs.
 
 Now we "count" our way through the assignments and try to satisfy the SORBE:
 
