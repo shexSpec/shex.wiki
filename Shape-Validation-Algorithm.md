@@ -26,7 +26,7 @@ and an input neighborhood
 ```
 
 , we can ignore the value restrictions and create a mapping from TC -> T based on predicate alone, a la:
-TC | T
+TC | [T]
 -- | --
 1 | ∅
 2 | T1, T2, T3
@@ -35,12 +35,14 @@ TC | T
 5 | T1, T2, T3
 
 It's actually more efficient to record the mapping from T -> TC:
-T | TC
+T | [TC]
 -- | --
 1 | TC2, TC4, TC5
 2 | TC2, TC4, TC5
 3 | TC2, TC4, TC5
 4 | TC3
+
+and pick exactly one assignment of T -> TC from the above list.
 
 Possible assignments of T to TC can be restricted to those which satisfy the single-occurrence regular bag expression (SORBE) `(12|34+)5`.
 A regular bag expression can be satisfied by taking scanning the input for any matching symbol (vs. "regular" regular expression where the state machine accepts only the next token).
