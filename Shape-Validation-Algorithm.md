@@ -108,9 +108,9 @@ which produces also produces the (ordered) series: `3445`, which matches the SOR
     <p1> . ; # TC1 -> ∅
     <p2> .   # TC2 -> ∅
   | <p3> . ; # TC3 -> T4
-    <p2> .+  # TC4 -> T1, T2
+    <p2> .+  # TC4 -> T2, T3
   ) ;
-  <p2> [1]   # TC5 -> T3
+  <p2> [1]   # TC5 -> T1
 }
 ````
 
