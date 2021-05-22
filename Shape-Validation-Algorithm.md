@@ -20,7 +20,7 @@ and an input neighborhood
 
 ``` turtle
 <n1> <p2> 1,  #T1
-          2 ; #T2
+          2,  #T2
           3 ; #T3
      <p3> 4 . #T4
 ```
