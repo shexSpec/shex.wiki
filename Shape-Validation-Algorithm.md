@@ -26,7 +26,7 @@ and an input neighborhood
 ```
 
 , we can ignore the value restrictions and create a mapping from TC -> T based on predicate alone, a la:
-TC | Ts
+TC | T
 -- | --
 1 | ∅
 2 | T1, T2, T3
@@ -34,7 +34,7 @@ TC | Ts
 4 | T1, T2, T3
 5 | T1, T2, T3
 
-wait, I think it was easier with T -> TC:
+It's actually more efficient to record the mapping from T -> TC:
 T | TC
 -- | --
 1 | TC2, TC4, TC5
